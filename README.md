@@ -1,2 +1,7 @@
-# adins-tool-jwt-decoder
-JWT Token Inspector &amp; Decoder (tool) — Managed by Adins CMS Studio
+# JWT Token Inspector & Decoder
+
+- Type: `tool`
+- Slug: `jwt-decoder`
+- Current Version: `v1.0.0`
+
+Managed automatically via Adins CMS Studio.
